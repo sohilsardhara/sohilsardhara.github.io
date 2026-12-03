@@ -1,13 +1,11 @@
 # Sohil Sardhara — Personal Website
 
-An accessible, responsive static portfolio site for GitHub Pages. It uses only HTML, CSS, JavaScript, and local artwork.
+A responsive personal portfolio for engineering leadership and full-stack work. The site is built with HTML, CSS, and JavaScript, with artwork in `assets/`.
 
 ## Preview locally
 
-Serve this folder with any static HTTP server and open its local address in a browser. No build step or package installation is needed.
+Serve this folder with a static HTTP server and open its local address in a browser. No build step or package installation is required.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-This site is intended for `https://sohilsardhara.github.io/`. Place these files at the root of the `sohilsardhara/sohilsardhara.github.io` repository and enable GitHub Pages from the `main` branch root if it is not already enabled.
-
-The current Codex workspace did not have the GitHub repository checked out, and the remote returned 404 with the available GitHub login. The site files here are ready to copy or commit once repository access is restored.
+The intended address is https://sohilsardhara.github.io/. The site files are in the root of this repository, with Pages source artwork in `assets/`. GitHub currently requires this private repository to be made public or the account upgraded before Pages can be enabled.
